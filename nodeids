@@ -1,0 +1,9 @@
+[
+  "tests/test_frontend.py::test_frontend_script_references_existing_unique_html_ids",
+  "tests/test_main.py::test_bookings_respect_capacity_and_keep_history",
+  "tests/test_main.py::test_delayed_flight_notifies_other_active_users",
+  "tests/test_main.py::test_existing_flight_database_is_migrated_without_data_loss",
+  "tests/test_main.py::test_flight_pagination_filters_and_csv_export",
+  "tests/test_main.py::test_login_rate_limit_persists_failed_attempts",
+  "tests/test_main.py::test_staff_permissions_and_admin_backup"
+]
